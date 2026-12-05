@@ -1,0 +1,9 @@
+node_modules/
+build/
+.gradle/
+*.jks
+local.properties
+uitest.mjs
+ui2.mjs
+ui3.mjs
+package*.json
